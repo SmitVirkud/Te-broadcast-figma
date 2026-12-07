@@ -1,0 +1,65 @@
+/* Teacher dashboard additions; shared styles.css keeps both portals visually consistent. */
+.role-switch { display: flex; align-items: center; gap: 8px; padding: 10px 8px 13px; color: rgba(255,255,255,.82); font-size: 10px; }
+.role-switch:hover { color: #fff; }
+.role-switch span { font-size: 14px; }
+.teacher-stat-foot { display: flex; align-items: center; gap: 8px; margin-top: 11px; }
+.teacher-stat-foot > small { color: #909992; font-size: 9px; }
+.mini-avatars { display: flex; padding-left: 2px; }
+.mini-avatars i { display: grid; width: 20px; height: 20px; place-items: center; margin-left: -3px; border: 2px solid #fff; border-radius: 50%; color: #45714f; background: #e7f2e7; font: 700 7px var(--sans); font-style: normal; }
+.mini-avatars i:nth-child(2) { color: #98614c; background: #f9e9df; }
+.mini-avatars i:nth-child(3) { color: #6f6093; background: #eee9f6; }
+.review-note { color: #a36c53; font-size: 9px; }
+.review-breakdown { display: flex; gap: 13px; margin-top: 11px; color: #87918a; font-size: 9px; }
+.review-breakdown span { display: inline-flex; align-items: center; gap: 5px; }
+.review-breakdown b { color: #4b554e; }
+.review-dot { width: 6px; height: 6px; border-radius: 50%; }
+.coral-dot { background: #e99b7d; }
+.blue-dot { background: #7ca3ce; }
+.teacher-grid { grid-template-columns: minmax(0, 1.3fr) minmax(290px, .9fr); }
+.teacher-class-list { margin-top: 12px; }
+.teacher-class { display: flex; align-items: center; gap: 12px; padding: 14px 0; border-top: 1px solid #f0f2ef; }
+.teacher-class-info { flex: 1; min-width: 0; }
+.teacher-class-info > p { overflow: hidden; margin: 5px 0 8px; color: #89928b; font-size: 9px; text-overflow: ellipsis; white-space: nowrap; }
+.class-meta { display: flex; flex-wrap: wrap; gap: 5px 12px; color: #909992; font-size: 8px; }
+.class-meta b { color: #566159; font-weight: 600; }
+.class-action { width: 28px; height: 28px; border: 0; border-radius: 5px; color: #7e8880; background: transparent; cursor: pointer; font-size: 17px; letter-spacing: 1px; }
+.class-action:hover { background: #f3f6f2; }
+.teacher-schedule .schedule-list { margin-top: 18px; }
+.upcoming-tag { color: #a86a4d; background: #fff1e9; }
+.attendance-panel { grid-column: 1; }
+.attendance-table-wrap { overflow-x: auto; margin-top: 14px; }
+.attendance-table { width: 100%; border-collapse: collapse; text-align: left; white-space: nowrap; }
+.attendance-table th { padding: 10px 9px; border-top: 1px solid #f0f2ef; border-bottom: 1px solid #f0f2ef; color: #929b94; font-size: 8px; font-weight: 600; }
+.attendance-table td { padding: 11px 9px; border-bottom: 1px solid #f0f2ef; color: #68736b; font-size: 9px; }
+.attendance-table tbody tr:last-child td { border-bottom: 0; }
+.attendance-table td strong, .attendance-table td small { display: block; }
+.attendance-table td strong { color: #3c463f; font-size: 9px; font-weight: 600; }
+.attendance-table td small { margin-top: 3px; color: #9aa29c; font-size: 8px; }
+.attendance-pill { padding: 4px 7px; border-radius: 10px; color: #18863a; background: #edf7ee; font-size: 8px; font-weight: 600; }
+.warning-pill { color: #a66c42; background: #fff3e8; }
+.row-action { padding: 4px 8px; border: 1px solid #e8eee8; border-radius: 5px; color: var(--green); background: white; font-size: 8px; cursor: pointer; }
+.row-action:hover { background: #f4f8f3; }
+.assignment-list { margin-top: 12px; }
+.assignment-item { display: flex; align-items: center; gap: 9px; padding: 12px 0; border-top: 1px solid #f0f2ef; }
+.assignment-icon { display: grid; flex: 0 0 auto; width: 32px; height: 32px; place-items: center; border-radius: 7px; font: 700 9px var(--serif); }
+.assignment-peach { color: #b66f55; background: #fff0e9; }
+.assignment-green { color: #288548; background: #eaf5e9; }
+.assignment-blue { color: #557eb0; background: #edf3fa; }
+.assignment-item > div { flex: 1; min-width: 0; }
+.assignment-item h3 { overflow: hidden; margin: 0 0 4px; color: #303a33; font-size: 9px; font-weight: 600; text-overflow: ellipsis; white-space: nowrap; }
+.assignment-item p { margin: 0; color: #939b95; font-size: 8px; }
+.submission-count { flex: 0 0 auto; padding: 4px 6px; border-radius: 4px; color: #a36c53; background: #fff2ec; font-size: 8px; }
+.assignment-dialog { width: min(440px, calc(100% - 32px)); padding: 23px; border: 1px solid #e9eee9; border-radius: 12px; color: var(--ink); background: white; box-shadow: 0 20px 70px rgba(24,49,29,.2); }
+.assignment-dialog::backdrop { background: rgba(24,35,27,.42); backdrop-filter: blur(2px); }
+.assignment-dialog form { display: grid; gap: 15px; }
+.dialog-header { display: flex; align-items: flex-start; justify-content: space-between; margin-bottom: 2px; }
+.dialog-header .eyebrow { margin-bottom: 5px; }
+.dialog-close { width: 30px; height: 30px; border: 0; border-radius: 6px; color: #737e76; background: #f4f6f3; cursor: pointer; font-size: 20px; }
+.form-field { display: grid; gap: 7px; color: #59645c; font-size: 10px; font-weight: 600; }
+.form-field input, .form-field select { width: 100%; height: 39px; padding: 0 10px; border: 1px solid #e5eae5; border-radius: 6px; outline: 0; color: #39433c; background: white; font-size: 11px; }
+.form-field input:focus, .form-field select:focus { border-color: #69ad77; box-shadow: 0 0 0 3px #078d2b18; }
+.dialog-actions { display: flex; justify-content: flex-end; gap: 8px; margin-top: 4px; }
+.secondary-button { min-height: 36px; padding: 0 13px; border: 1px solid #e5eae5; border-radius: 6px; color: #606b63; background: white; font-size: 10px; cursor: pointer; }
+.dialog-actions .primary-button { min-height: 36px; font-size: 10px; }
+@media (max-width: 1120px) { .teacher-grid { grid-template-columns: minmax(0, 1.2fr) minmax(270px, .9fr); } }
+@media (max-width: 760px) { .teacher-grid { grid-template-columns: minmax(0, 1fr); } .attendance-panel { grid-column: auto; } .role-switch { padding-top: 12px; } }
