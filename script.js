@@ -26,7 +26,7 @@ sidebarScrim.addEventListener('click', closeSidebar);
 
 const pageNames = {
   dashboard: 'Dashboard', payments: 'Payment Info', registration: 'Registration',
-  notice: 'Notice', result: 'Result', attendance: 'Attendance', courses: 'Courses'
+  notice: 'Notice', result: 'Result', attendance: 'Attendance', courses: 'Subjects'
 };
 
 document.querySelectorAll('[data-page]').forEach((link) => {
@@ -68,7 +68,7 @@ document.getElementById('scheduleButton').addEventListener('click', () => {
   document.querySelector('.schedule-panel').scrollIntoView({ behavior: 'smooth', block: 'center' });
 });
 document.getElementById('allScheduleButton').addEventListener('click', () => showToast('You’re viewing all classes for today'));
-document.getElementById('logoutButton').addEventListener('click', () => showToast('You have been safely logged out'));
+document.getElementById('logoutButton').addEventListener('click', () => showToast('Jay has safely logged out'));
 document.querySelector('.notification-button').addEventListener('click', () => showToast('You’re all caught up on notifications'));
 
 document.getElementById('todayLabel').textContent = new Intl.DateTimeFormat('en', {
