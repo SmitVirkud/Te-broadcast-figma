@@ -1,0 +1,132 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#078d2b">
+  <meta name="description" content="Vidyālankar Polytechnic principal dashboard">
+  <title>Principal Dashboard | Vidyālankar Polytechnic</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="principal.css">
+</head>
+<body class="principal-dashboard">
+<div class="app-shell">
+  <aside class="sidebar" id="sidebar" aria-label="Principal navigation">
+    <a class="brand" href="principal.html"><span class="brand-mark">VP</span><span class="brand-name">vidyalankar Polytechnic</span></a>
+    <nav class="nav-list" aria-label="Dashboard sections">
+      <a class="nav-link active" href="#overview" data-section="overview"><span class="nav-icon">▦</span><span>Dashboard</span></a>
+      <a class="nav-link" href="#academics" data-section="academics"><span class="nav-icon">▥</span><span>Academics</span></a>
+      <a class="nav-link" href="#people" data-section="people"><span class="nav-icon">♙</span><span>People</span></a>
+      <a class="nav-link" href="#operations" data-section="operations"><span class="nav-icon">▣</span><span>Operations</span></a>
+      <a class="nav-link" href="#schedule" data-section="schedule"><span class="nav-icon">▧</span><span>Schedule</span></a>
+      <a class="nav-link" href="#approvals" data-section="approvals"><span class="nav-icon">▤</span><span>Approvals</span><span class="nav-badge">5</span></a>
+      <a class="nav-link" href="#notices" data-section="notices"><span class="nav-icon">◷</span><span>Notices</span></a>
+    </nav>
+    <div class="sidebar-bottom">
+      <a class="role-switch" href="index.html">↗ Switch to student view</a>
+      <div class="profile-mini"><div class="avatar">PR</div><div><strong>Principal</strong><small>Administration portal</small></div></div>
+      <button class="nav-link logout" id="logoutButton" type="button"><span class="nav-icon">↪</span><span>Logout</span></button>
+    </div>
+  </aside>
+
+  <main class="main-area" id="overview">
+    <header class="topbar">
+      <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+      <div class="breadcrumb"><span>Administration</span><span class="crumb-separator">/</span><strong id="currentPage">Dashboard</strong></div>
+      <div class="topbar-actions">
+        <label class="search-box"><span aria-hidden="true">⌕</span><input id="searchInput" type="search" placeholder="Search school updates..." aria-label="Search dashboard"><kbd>⌘ K</kbd></label>
+        <button class="icon-button notification-button" type="button" aria-label="Notifications">♧<i></i></button>
+        <button class="top-avatar" type="button" aria-label="Principal profile">PR</button>
+      </div>
+    </header>
+
+    <section class="page-content">
+      <div class="welcome-row">
+        <div><p class="eyebrow" id="todayLabel"></p><h1>Good morning, Principal <span aria-hidden="true">✦</span></h1><p class="muted">A clear view of campus performance and priorities.</p></div>
+        <button class="primary-button" id="reportButton" type="button">▤ Executive overview</button>
+      </div>
+
+      <section class="principal-banner" aria-label="Institution overview">
+        <div class="principal-mark">VP</div>
+        <div><p class="eyebrow">INSTITUTION OVERVIEW</p><h2>Vidyālankar Polytechnic</h2><p>Academic year 2026–27 <span>·</span> All departments</p></div>
+        <span class="principal-status"><i></i> Campus active</span>
+      </section>
+
+      <div class="summary-grid principal-summary" aria-label="Institution summary">
+        <article class="summary-card"><div class="card-heading"><span>Total students</span><span class="metric-icon green-icon">♙</span></div><div class="metric-row"><strong>2,846</strong><span class="trend positive">↑ 3.8%</span></div><small>Across all programs</small></article>
+        <article class="summary-card"><div class="card-heading"><span>Faculty and staff</span><span class="metric-icon peach-icon">♧</span></div><div class="metric-row"><strong>164</strong><span class="course-note">12 departments</span></div><small>Active teaching and support staff</small></article>
+        <article class="summary-card"><div class="card-heading"><span>Average attendance</span><span class="metric-icon blue-icon">◷</span></div><div class="metric-row"><strong>89<span>%</span></strong><span class="trend positive">↑ 1.6%</span></div><div class="progress-track"><span style="width:89%"></span></div><small>Institution-wide this semester</small></article>
+        <article class="summary-card"><div class="card-heading"><span>Items awaiting approval</span><span class="metric-icon purple-icon">▤</span></div><div class="metric-row"><strong>05</strong><span class="principal-attention">Needs review</span></div><small>Academic and administrative</small></article>
+      </div>
+
+      <div class="content-grid principal-grid">
+        <section class="panel" id="academics">
+          <div class="panel-header"><div><p class="eyebrow">INSTITUTION-WIDE</p><h2>Academic outcomes</h2></div><span class="principal-pill">Semester 4</span></div>
+          <div class="principal-programs">
+            <article class="principal-program"><span class="course-art art-peach">CE</span><div class="program-info"><h3>Computer Engineering</h3><p>Average result · 486 students</p><div class="program-track"><span style="width:82%"></span></div></div><strong>82%</strong></article>
+            <article class="principal-program"><span class="course-art art-green">EE</span><div class="program-info"><h3>Electronics Engineering</h3><p>Average result · 392 students</p><div class="program-track"><span style="width:78%"></span></div></div><strong>78%</strong></article>
+            <article class="principal-program"><span class="course-art art-blue">IT</span><div class="program-info"><h3>Information Technology</h3><p>Average result · 428 students</p><div class="program-track"><span style="width:86%"></span></div></div><strong>86%</strong></article>
+            <article class="principal-program"><span class="course-art art-peach">ME</span><div class="program-info"><h3>Mechanical Engineering</h3><p>Average result · 354 students</p><div class="program-track"><span style="width:75%"></span></div></div><strong>75%</strong></article>
+          </div>
+          <p class="principal-note">Program results shown are sample dashboard data.</p>
+        </section>
+
+        <section class="panel" id="people">
+          <div class="panel-header"><div><p class="eyebrow">CAMPUS COMMUNITY</p><h2>People snapshot</h2></div><span class="principal-pill">This semester</span></div>
+          <div class="people-metrics">
+            <div><span class="people-icon green-icon">♙</span><p><strong>2,846</strong><small>Enrolled students</small></p><span class="people-change">+3.8%</span></div>
+            <div><span class="people-icon peach-icon">♧</span><p><strong>142</strong><small>Faculty members</small></p><span class="people-change">18 departments</span></div>
+            <div><span class="people-icon blue-icon">▣</span><p><strong>22</strong><small>Staff on campus</small></p><span class="people-change">Today</span></div>
+          </div>
+          <p class="principal-note">Headcount figures are illustrative sample data.</p>
+        </section>
+
+        <section class="panel" id="operations">
+          <div class="panel-header"><div><p class="eyebrow">CAMPUS OPERATIONS</p><h2>Operations overview</h2></div><span class="principal-pill">Current term</span></div>
+          <div class="operations-list">
+            <div><span><i class="operation-dot dot-ok"></i>Facilities status</span><strong class="operation-good">Operational</strong></div>
+            <div><span><i class="operation-dot dot-warn"></i>Maintenance requests</span><strong>08 open</strong></div>
+            <div><span><i class="operation-dot dot-ok"></i>Budget utilization</span><strong>68%</strong></div>
+            <div><span><i class="operation-dot dot-blue"></i>Upcoming events</span><strong>03 this week</strong></div>
+          </div>
+          <p class="principal-note">Operational metrics are sample data and are not connected to campus systems.</p>
+        </section>
+
+        <section class="panel" id="schedule">
+          <div class="panel-header"><div><p class="eyebrow" id="scheduleDay">TODAY</p><h2>Leadership schedule</h2></div><span class="principal-pill">3 events</span></div>
+          <div class="schedule-list">
+            <article class="schedule-item"><time>09:00<small>AM</small></time><span class="timeline-dot dot-green"></span><div class="schedule-info"><h3>Academic council check-in</h3><p>Board room · Administration</p><span class="schedule-tag">Completed</span></div></article>
+            <article class="schedule-item"><time>11:30<small>AM</small></time><span class="timeline-dot dot-peach"></span><div class="schedule-info"><h3>Department heads meeting</h3><p>Conference room · Block A</p><span class="schedule-tag upcoming-tag">Up next</span></div></article>
+            <article class="schedule-item"><time>02:00<small>PM</small></time><span class="timeline-dot dot-blue"></span><div class="schedule-info"><h3>Campus facilities review</h3><p>Operations office</p></div></article>
+          </div>
+          <p class="principal-note">Sample schedule for demonstration.</p>
+        </section>
+
+        <section class="panel" id="approvals">
+          <div class="panel-header"><div><p class="eyebrow">ACTION REQUIRED</p><h2>Approval queue</h2></div><span class="principal-queue-count">5 pending</span></div>
+          <div class="approval-list">
+            <article><span class="approval-icon queue-peach">▤</span><div><h3>Semester results sign-off</h3><p>Computer Engineering · 2 items</p></div><span>Pending</span></article>
+            <article><span class="approval-icon queue-blue">♙</span><div><h3>Faculty appointment request</h3><p>Information Technology · 1 request</p></div><span>Pending</span></article>
+            <article><span class="approval-icon queue-green">▣</span><div><h3>Laboratory equipment purchase</h3><p>Electronics Engineering · 1 request</p></div><span>Pending</span></article>
+          </div>
+          <p class="principal-note">Demo queue only; no approvals are submitted here.</p>
+        </section>
+
+        <section class="panel" id="notices">
+          <div class="panel-header"><div><p class="eyebrow">CAMPUS COMMUNICATION</p><h2>Latest notices</h2></div><span class="principal-pill">2 new</span></div>
+          <article class="principal-notice"><span class="notice-marker marker-coral"></span><div><div class="notice-meta"><span class="notice-category">ACADEMIC</span><time>Today</time></div><h3>Internal assessment submission deadline</h3><p>Departments are requested to complete internal assessment submissions before the upcoming review.</p></div></article>
+          <article class="principal-notice"><span class="notice-marker marker-green"></span><div><div class="notice-meta"><span class="notice-category green-category">CAMPUS</span><time>Yesterday</time></div><h3>Annual project showcase · 22 May</h3><p>Students and faculty are invited to the institute-wide project showcase in the main hall.</p></div></article>
+        </section>
+      </div>
+      <footer class="page-footer"><span>© 2026 Vidyālankar Polytechnic</span><span>Sample data · <a href="mailto:support@vidyalankar.edu">Contact administration support</a></span></footer>
+    </section>
+  </main>
+</div>
+<div class="sidebar-scrim" id="sidebarScrim"></div>
+<div class="toast" id="toast" role="status" aria-live="polite"></div>
+<script src="principal.js"></script>
+</body>
+</html>
