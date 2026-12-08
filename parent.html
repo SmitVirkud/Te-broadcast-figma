@@ -1,0 +1,110 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#078d2b">
+  <meta name="description" content="Vidyālankar Polytechnic parent dashboard">
+  <title>Parent Dashboard | Vidyālankar Polytechnic</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="parent.css">
+</head>
+<body>
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Parent navigation">
+      <a class="brand" href="parent.html" aria-label="Vidyālankar Polytechnic home">
+        <span class="brand-mark">VP</span>
+        <span class="brand-name">vidyalankar Polytechnic</span>
+      </a>
+      <nav class="nav-list">
+        <a class="nav-link active" href="#overview" data-section="overview"><span class="nav-icon" aria-hidden="true">▦</span><span>Dashboard</span></a>
+        <a class="nav-link" href="#attendance" data-section="attendance"><span class="nav-icon" aria-hidden="true">◷</span><span>Attendance</span></a>
+        <a class="nav-link" href="#academics" data-section="academics"><span class="nav-icon" aria-hidden="true">▥</span><span>Academic progress</span></a>
+        <a class="nav-link" href="#fees" data-section="fees"><span class="nav-icon" aria-hidden="true">▣</span><span>Fee details</span></a>
+        <a class="nav-link" href="#schedule" data-section="schedule"><span class="nav-icon" aria-hidden="true">▧</span><span>Timetable</span></a>
+        <a class="nav-link" href="#notices" data-section="notices"><span class="nav-icon" aria-hidden="true">▤</span><span>Notices</span><span class="nav-badge">2</span></a>
+      </nav>
+      <div class="sidebar-bottom">
+        <a class="role-switch" href="index.html"><span aria-hidden="true">↗</span> Switch to student view</a>
+        <div class="profile-mini"><div class="avatar">JP</div><div><strong>Jay’s Parent</strong><small>Parent portal</small></div></div>
+        <button class="nav-link logout" id="logoutButton" type="button"><span class="nav-icon" aria-hidden="true">↪</span><span>Logout</span></button>
+      </div>
+    </aside>
+
+    <main class="main-area" id="overview">
+      <header class="topbar">
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+        <div class="breadcrumb"><span>Parent Portal</span><span class="crumb-separator">/</span><strong id="currentPage">Dashboard</strong></div>
+        <div class="topbar-actions">
+          <label class="search-box"><span aria-hidden="true">⌕</span><input id="searchInput" type="search" placeholder="Search updates..." aria-label="Search dashboard"><kbd>⌘ K</kbd></label>
+          <button class="icon-button notification-button" type="button" aria-label="Notifications"><span aria-hidden="true">♧</span><i></i></button>
+          <button class="top-avatar" type="button" aria-label="Jay’s parent profile">JP</button>
+        </div>
+      </header>
+
+      <section class="page-content">
+        <div class="welcome-row">
+          <div><p class="eyebrow" id="todayLabel"></p><h1>Welcome back, Parent <span aria-hidden="true">✦</span></h1><p class="muted">Here’s the latest on Jay’s learning and campus life.</p></div>
+          <button class="primary-button" id="contactButton" type="button"><span aria-hidden="true">✉</span> Contact the college</button>
+        </div>
+
+        <section class="student-banner" aria-label="Student profile">
+          <div class="student-avatar">JS</div>
+          <div class="student-identity"><p class="eyebrow">STUDENT PROFILE</p><h2>Jay Student</h2><p>Electonics and Computer Engineering <span>·</span> Semester 4 <span>·</span> Student ID VP-240184</p></div>
+          <span class="student-status"><i></i> Enrolled</span>
+        </section>
+
+        <div class="summary-grid" aria-label="Student summary">
+          <article class="summary-card"><div class="card-heading"><span>Attendance</span><span class="metric-icon green-icon" aria-hidden="true">◷</span></div><div class="metric-row"><strong>86<span>%</span></strong><span class="trend positive">Good standing</span></div><div class="progress-track"><span style="width:86%"></span></div><small>Above the 75% minimum requirement</small></article>
+          <article class="summary-card"><div class="card-heading"><span>Current GPA</span><span class="metric-icon peach-icon" aria-hidden="true">✧</span></div><div class="metric-row"><strong>3.74<span class="out-of"> / 4.0</span></strong><span class="trend positive">↑ 0.18</span></div><div class="parent-sparkline" aria-label="GPA trending upward"><i style="height:34%"></i><i style="height:45%"></i><i style="height:39%"></i><i style="height:57%"></i><i style="height:70%"></i><i style="height:83%"></i><i style="height:100%"></i></div><small>Improved since last semester</small></article>
+          <article class="summary-card" id="fees"><div class="card-heading"><span>Fee status</span><span class="metric-icon blue-icon" aria-hidden="true">▣</span></div><div class="metric-row"><strong class="status-paid">Paid</strong><span class="status-pill">Up to date</span></div><div class="fee-detail"><span>Next payment due</span><strong>01 Aug 2025</strong></div><small>Tuition · Semester 4</small></article>
+          <article class="summary-card"><div class="card-heading"><span>Subjects</span><span class="metric-icon purple-icon" aria-hidden="true">▧</span></div><div class="metric-row"><strong>03</strong><span class="course-note">This semester</span></div><div class="parent-subjects"><span>OS</span><span>ES</span><span>IoT</span></div><small>Electonics and Computer Engineering · Semester 4</small></article>
+        </div>
+
+        <div class="content-grid parent-grid">
+          <section class="panel progress-panel" id="academics">
+            <div class="panel-header"><div><p class="eyebrow">SEMESTER 4</p><h2>Academic progress</h2></div><span class="term-pill">2025–26</span></div>
+            <div class="progress-subject-list">
+              <article class="progress-subject"><div class="subject-heading"><span class="subject-icon art-peach">OS</span><div><h3>Operating System using Linux</h3><p>Prof. Priya Shah</p></div><strong>3.8</strong></div><div class="subject-progress"><span style="width:78%"></span></div><small>Course progress <b>78%</b></small></article>
+              <article class="progress-subject"><div class="subject-heading"><span class="subject-icon art-green">ES</span><div><h3>Embedded System</h3><p>Prof. Rohan Shetty</p></div><strong>3.6</strong></div><div class="subject-progress"><span style="width:68%"></span></div><small>Course progress <b>68%</b></small></article>
+              <article class="progress-subject"><div class="subject-heading"><span class="subject-icon art-blue">IoT</span><div><h3>Internet of Things</h3><p>Prof. Anjum Mujawar</p></div><strong>3.9</strong></div><div class="subject-progress"><span style="width:84%"></span></div><small>Course progress <b>84%</b></small></article>
+            </div>
+            <p class="data-note">Grades and progress shown here are sample dashboard data.</p>
+          </section>
+
+          <section class="panel attendance-panel" id="attendance">
+            <div class="panel-header"><div><p class="eyebrow">THIS SEMESTER</p><h2>Attendance overview</h2></div><span class="attendance-score">86%</span></div>
+            <div class="attendance-ring-wrap"><div class="attendance-ring"><div><strong>86%</strong><small>Overall</small></div></div><div class="attendance-legend"><span><i class="legend-green"></i>Present <b>112</b></span><span><i class="legend-peach"></i>Absent <b>18</b></span><span><i class="legend-gray"></i>Classes held <b>130</b></span></div></div>
+            <div class="attendance-message"><span aria-hidden="true">✓</span><p><strong>On track</strong><br>Jay is meeting the attendance requirement.</p></div>
+          </section>
+
+          <section class="panel schedule-panel parent-schedule" id="schedule">
+            <div class="panel-header"><div><p class="eyebrow" id="scheduleDay">TODAY</p><h2>Class timetable</h2></div><button class="more-button" id="scheduleButton" type="button" aria-label="View timetable options">···</button></div>
+            <div class="schedule-list">
+              <article class="schedule-item"><time>09:00<small>AM</small></time><span class="timeline-dot dot-green"></span><div class="schedule-info"><h3>Operating System using Linux</h3><p>Lecture · Room B-204</p><span class="schedule-tag">Completed</span></div></article>
+              <article class="schedule-item"><time>11:30<small>AM</small></time><span class="timeline-dot dot-peach"></span><div class="schedule-info"><h3>Embedded System</h3><p>Practical · Embedded Lab</p><span class="schedule-tag upcoming-tag">Up next</span></div></article>
+              <article class="schedule-item"><time>02:00<small>PM</small></time><span class="timeline-dot dot-blue"></span><div class="schedule-info"><h3>Internet of Things</h3><p>Lecture · IoT Lab</p></div></article>
+            </div>
+            <button class="schedule-link" id="fullTimetable" type="button">View full timetable <span aria-hidden="true">→</span></button>
+          </section>
+
+          <section class="panel notices-panel" id="notices">
+            <div class="panel-header"><div><p class="eyebrow">COLLEGE UPDATES</p><h2>Notices for parents</h2></div><span class="notice-count">2 new</span></div>
+            <div class="parent-notice-list">
+              <article class="parent-notice"><span class="notice-marker marker-coral"></span><div><div class="notice-meta"><span class="notice-category">EXAM</span><time>Today</time></div><h3>Mid-semester exam timetable published</h3><p>Please review the exam dates with your student. The timetable is available in the student portal.</p></div></article>
+              <article class="parent-notice"><span class="notice-marker marker-green"></span><div><div class="notice-meta"><span class="notice-category green-category">CAMPUS</span><time>Yesterday</time></div><h3>Parent-teacher meeting · 24 May</h3><p>Appointments are available between 10:00 AM and 1:00 PM. Contact the department to book.</p></div></article>
+            </div>
+          </section>
+        </div>
+        <footer class="page-footer"><span>© 2025 Vidyālankar Polytechnic</span><span>Need help? <a href="mailto:support@vidyalankar.edu">Contact parent support</a></span></footer>
+      </section>
+    </main>
+  </div>
+  <div class="sidebar-scrim" id="sidebarScrim"></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="parent.js"></script>
+</body>
+</html>
