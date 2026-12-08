@@ -1,0 +1,63 @@
+/* Parent dashboard styles; shared styles.css maintains the existing portal design. */
+.role-switch { display: flex; align-items: center; gap: 8px; padding: 10px 8px 13px; color: rgba(255,255,255,.82); font-size: 10px; }
+.role-switch:hover { color: #fff; }
+.role-switch span { font-size: 14px; }
+.student-banner { display: flex; align-items: center; gap: 14px; margin: 0 0 18px; padding: 14px 17px; border: 1px solid #e9eee9; border-radius: 9px; background: linear-gradient(110deg, #fff 0%, #fbfdf9 100%); box-shadow: 0 3px 12px rgba(33,54,38,.025); }
+.student-avatar { display: grid; width: 48px; height: 48px; flex: 0 0 auto; place-items: center; border: 3px solid #eef7ee; border-radius: 50%; color: #126632; background: #dbf1dd; font-size: 13px; font-weight: 700; }
+.student-identity { flex: 1; min-width: 0; }
+.student-identity .eyebrow { margin-bottom: 4px; }
+.student-identity h2 { margin: 0 0 4px; font: 700 17px/1.2 var(--serif); }
+.student-identity > p:last-child { margin: 0; color: #89928b; font-size: 9px; }
+.student-identity > p span { padding: 0 4px; color: #c1c8c2; }
+.student-status { display: inline-flex; align-items: center; gap: 6px; padding: 6px 9px; border-radius: 12px; color: #18863a; background: #edf7ee; font-size: 9px; font-weight: 600; }
+.student-status i { width: 6px; height: 6px; border-radius: 50%; background: #48a55c; }
+.parent-sparkline { display: flex; height: 27px; align-items: flex-end; gap: 5px; margin: 8px 0 4px; }
+.parent-sparkline i { width: 12px; max-height: 100%; border-radius: 3px 3px 1px 1px; background: #efb69c; }
+.parent-subjects { display: flex; gap: 5px; margin: 12px 0 7px; }
+.parent-subjects span { display: grid; width: 22px; height: 17px; place-items: center; border-radius: 4px; color: #745a9b; background: #f0ebf7; font-size: 7px; font-weight: 700; }
+.parent-subjects span:first-child { color: #b66f55; background: #fff0e9; }
+.parent-subjects span:nth-child(2) { color: #288548; background: #eaf5e9; }
+.parent-grid { grid-template-columns: minmax(0, 1.2fr) minmax(270px, .9fr); }
+.term-pill, .notice-count { padding: 5px 8px; border-radius: 12px; color: #6d786f; background: #f2f5f1; font-size: 8px; font-weight: 600; }
+.progress-subject-list { margin-top: 12px; }
+.progress-subject { padding: 13px 0; border-top: 1px solid #f0f2ef; }
+.subject-heading { display: flex; align-items: center; gap: 10px; }
+.subject-icon { display: grid; width: 35px; height: 35px; flex: 0 0 auto; place-items: center; border-radius: 7px; font: 700 10px var(--serif); }
+.subject-heading > div { flex: 1; min-width: 0; }
+.subject-heading h3 { overflow: hidden; margin: 0 0 4px; color: #303a33; font-size: 10px; font-weight: 600; text-overflow: ellipsis; white-space: nowrap; }
+.subject-heading p { margin: 0; color: #939b95; font-size: 8px; }
+.subject-heading > strong { color: #4a554d; font: 700 15px var(--serif); }
+.subject-progress { overflow: hidden; height: 4px; margin: 10px 0 5px; border-radius: 5px; background: #edf1ed; }
+.subject-progress span { display: block; height: 100%; border-radius: inherit; background: #54a565; }
+.progress-subject:nth-child(2) .subject-progress span { background: #e7a284; }
+.progress-subject:nth-child(3) .subject-progress span { background: #83a7cd; }
+.progress-subject > small { display: block; color: #9aa29c; font-size: 8px; }
+.progress-subject > small b { float: right; color: #657168; font-weight: 600; }
+.data-note { margin: 5px 0 0; color: #a0a7a1; font-size: 8px; }
+.attendance-score { color: #18863a; font: 700 19px var(--serif); }
+.attendance-ring-wrap { display: flex; align-items: center; gap: 18px; padding: 20px 4px 17px; }
+.attendance-ring { display: grid; width: 106px; height: 106px; flex: 0 0 auto; place-items: center; border-radius: 50%; background: conic-gradient(#2c9b4e 0 86%, #f0b89e 86% 100%); }
+.attendance-ring > div { display: flex; width: 78px; height: 78px; flex-direction: column; align-items: center; justify-content: center; border-radius: 50%; background: white; }
+.attendance-ring strong { color: #303a33; font: 700 20px var(--serif); }
+.attendance-ring small { margin-top: 3px; color: #929b94; font-size: 8px; }
+.attendance-legend { display: grid; gap: 10px; color: #818b83; font-size: 9px; }
+.attendance-legend span { display: grid; grid-template-columns: 7px 1fr auto; align-items: center; gap: 7px; }
+.attendance-legend b { color: #4d5850; font-weight: 600; }
+.attendance-legend i { width: 7px; height: 7px; border-radius: 50%; }
+.legend-green { background: #2c9b4e; }
+.legend-peach { background: #f0b89e; }
+.legend-gray { background: #dce3dc; }
+.attendance-message { display: flex; align-items: center; gap: 9px; padding: 10px; border: 1px solid #e6f1e7; border-radius: 6px; color: #18863a; background: #f5faf4; }
+.attendance-message > span { display: grid; width: 20px; height: 20px; flex: 0 0 auto; place-items: center; border-radius: 50%; background: #e1f1e3; font-size: 11px; }
+.attendance-message p { margin: 0; color: #77827a; font-size: 8px; line-height: 1.5; }
+.attendance-message strong { color: #378347; font-size: 9px; }
+.parent-schedule .schedule-list { margin-top: 18px; }
+.notices-panel { grid-column: 1; }
+.parent-notice-list { margin-top: 12px; }
+.parent-notice { display: flex; gap: 12px; padding: 13px 0; border-top: 1px solid #f0f2ef; }
+.parent-notice > div { flex: 1; min-width: 0; }
+.parent-notice h3 { overflow: hidden; margin: 0 0 5px; color: #303a33; font-size: 10px; font-weight: 600; text-overflow: ellipsis; white-space: nowrap; }
+.parent-notice p { margin: 0; color: #89928b; font-size: 9px; line-height: 1.55; }
+@media (max-width: 1120px) { .parent-grid { grid-template-columns: minmax(0, 1.1fr) minmax(260px, .9fr); } }
+@media (max-width: 760px) { .parent-grid { grid-template-columns: minmax(0, 1fr); } .notices-panel { grid-column: auto; } .role-switch { padding-top: 12px; } }
+@media (max-width: 480px) { .student-banner { align-items: flex-start; gap: 10px; padding: 12px; } .student-avatar { width: 40px; height: 40px; } .student-identity h2 { font-size: 15px; } .student-identity > p:last-child { line-height: 1.5; } .student-status { margin-left: auto; padding: 5px 7px; font-size: 8px; } .attendance-ring-wrap { justify-content: center; gap: 13px; } .attendance-ring { width: 93px; height: 93px; } .attendance-ring > div { width: 69px; height: 69px; } }
