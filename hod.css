@@ -1,0 +1,97 @@
+.hod-dashboard { --hod-line: #eff2ef; }
+.hod-department-banner { display:flex; align-items:center; gap:15px; min-height:94px; margin:0 0 18px; padding:17px 20px; border:1px solid #e8eee8; border-radius:9px; background:linear-gradient(110deg,#fff,#f5faf4); }
+.hod-department-mark { display:grid; width:52px; height:52px; flex:0 0 auto; place-items:center; border:1px solid #dcebdd; border-radius:12px; color:#248243; background:#eaf5e9; font:700 16px var(--serif); }
+.hod-department-copy { min-width:0; }
+.hod-department-copy .eyebrow { margin-bottom:4px; }
+.hod-department-copy h2 { color:#29362c; font-size:17px; }
+.hod-department-copy p:last-child { margin:5px 0 0; color:#89928b; font-size:10px; }
+.hod-department-copy p span { padding:0 4px; color:#b7c0b8; }
+.hod-term-pill, .hod-panel-pill { display:inline-flex; flex:0 0 auto; align-items:center; gap:6px; padding:6px 9px; border:1px solid #e9eee9; border-radius:14px; color:#6b776e; background:#fff; font-size:9px; font-weight:600; }
+.hod-term-pill { margin-left:auto; color:#238242; border-color:#e0eee1; background:#f7fbf7; }
+.hod-term-pill i { width:6px; height:6px; border-radius:50%; background:#4ea765; }
+.hod-summary-grid { margin-bottom:18px; }
+.hod-summary-grid .summary-card { min-height:143px; }
+.hod-card-foot { display:flex; align-items:center; justify-content:space-between; margin-top:12px; color:#929b94; font-size:9px; }
+.hod-card-foot a { color:var(--green); font-weight:600; }
+.hod-review-note { margin-left:auto; color:#c47a61; font-size:9px; font-weight:600; }
+.hod-content-grid { grid-template-columns:minmax(0,1.25fr) minmax(280px,.9fr); }
+.hod-performance-list, .hod-faculty-list, .hod-queue-list, .hod-notice-list { margin-top:12px; }
+.hod-subject, .hod-faculty, .hod-queue-item, .hod-notice { padding:12px 0; border-top:1px solid var(--hod-line); }
+.hod-subject-heading { display:flex; align-items:center; gap:11px; }
+.hod-subject-heading .course-art { width:38px; height:38px; font-size:11px; }
+.hod-subject-name { min-width:0; flex:1; }
+.hod-subject-name h3, .hod-faculty-info h3, .hod-queue-item h3, .hod-notice h3 { overflow:hidden; margin:0; color:#303a33; font-size:10px; font-weight:600; text-overflow:ellipsis; white-space:nowrap; }
+.hod-subject-name p, .hod-faculty-info p, .hod-queue-item p { overflow:hidden; margin:4px 0 0; color:#8d968f; font-size:9px; text-overflow:ellipsis; white-space:nowrap; }
+.hod-subject-score { flex:0 0 auto; text-align:right; }
+.hod-subject-score strong { display:block; color:#39453d; font:700 14px var(--serif); }
+.hod-subject-score small { color:#98a099; font-size:8px; }
+.hod-progress-row { display:flex; justify-content:space-between; margin:10px 0 5px; color:#89928b; font-size:8px; }
+.hod-progress-row strong { color:#647168; }
+.hod-progress-track, .hod-workload-track { overflow:hidden; height:4px; border-radius:5px; background:#edf1ed; }
+.hod-progress-track span, .hod-workload-track span { display:block; height:100%; border-radius:inherit; background:#54a565; }
+.hod-subject:nth-child(2) .hod-progress-track span { background:#e7a284; }
+.hod-subject:nth-child(3) .hod-progress-track span { background:#83a7cd; }
+.hod-data-note { margin:8px 0 0; color:#9aa29c; font-size:8px; line-height:1.5; }
+.hod-faculty { display:flex; align-items:center; gap:9px; }
+.hod-faculty-avatar { display:grid; width:32px; height:32px; flex:0 0 auto; place-items:center; border-radius:50%; font-size:8px; font-weight:700; }
+.avatar-peach { color:#b66f55; background:#fff0e9; }
+.avatar-green { color:#288548; background:#eaf5e9; }
+.avatar-blue { color:#557eb0; background:#edf3fa; }
+.hod-faculty-info { min-width:0; flex:1; }
+.hod-workload-track { height:3px; margin-top:7px; }
+.hod-workload-track span { background:#7eab87; }
+.hod-workload-value { min-width:33px; text-align:center; }
+.hod-workload-value strong { display:block; color:#404b43; font:700 13px var(--serif); }
+.hod-workload-value small { color:#9aa29c; font-size:7px; }
+.hod-attendance-score { color:#248243; font:700 20px var(--serif); }
+.hod-attendance-content { display:flex; align-items:center; justify-content:space-around; gap:15px; padding:18px 4px 14px; }
+.hod-attendance-ring { display:grid; width:112px; height:112px; flex:0 0 auto; place-items:center; border-radius:50%; background:conic-gradient(#4b9e5e 0 88%,#edf1ed 88%); }
+.hod-attendance-ring > div { display:grid; width:83px; height:83px; align-content:center; justify-items:center; border-radius:50%; background:#fff; }
+.hod-attendance-ring strong { color:#303a33; font:700 21px var(--serif); }
+.hod-attendance-ring small { color:#939b95; font-size:8px; }
+.hod-attendance-stats { display:grid; gap:12px; min-width:112px; }
+.hod-attendance-stats > div, .hod-attendance-stats > div > span { display:flex; align-items:center; }
+.hod-attendance-stats > div { justify-content:space-between; gap:10px; }
+.hod-attendance-stats > div > span { gap:6px; color:#828c84; font-size:9px; }
+.hod-attendance-stats strong { color:#4c584f; font-size:9px; }
+.hod-dot { width:7px; height:7px; border-radius:50%; }
+.legend-present { background:#4b9e5e; }
+.legend-absent { background:#e8a181; }
+.legend-held { background:#cbd2cc; }
+.hod-attendance-message { display:flex; align-items:center; gap:9px; padding:10px 11px; border:1px solid #e8f1e8; border-radius:6px; background:#f7fbf7; }
+.hod-attendance-message > span { display:grid; width:20px; height:20px; flex:0 0 auto; place-items:center; border-radius:50%; color:#278043; background:#e5f3e7; }
+.hod-attendance-message p { margin:0; color:#7f8a81; font-size:8px; line-height:1.5; }
+.hod-attendance-message p strong { color:#3a6e45; font-size:9px; }
+.hod-queue-count, .hod-queue-status { border-radius:12px; color:#b86f54; background:#fff2ec; font-size:8px; font-weight:600; }
+.hod-queue-count { padding:5px 8px; }
+.hod-queue-item { display:flex; align-items:center; gap:9px; }
+.hod-queue-item > div { min-width:0; flex:1; }
+.hod-queue-item p { font-size:8px; }
+.hod-queue-icon { display:grid; width:31px; height:31px; flex:0 0 auto; place-items:center; border-radius:7px; }
+.queue-peach { color:#c47a61; background:#fff1eb; }
+.queue-blue { color:#5e8ec3; background:#edf4fb; }
+.queue-green { color:#33864b; background:#eaf6eb; }
+.hod-queue-status { flex:0 0 auto; padding:4px 6px; }
+.hod-notice { display:flex; gap:11px; }
+.hod-notice > div { min-width:0; flex:1; }
+.hod-notice .notice-meta { margin-bottom:5px; }
+.hod-notice h3 { margin-bottom:5px; }
+.hod-notice p { margin:0; color:#89928b; font-size:9px; line-height:1.55; }
+@media (max-width:760px) {
+  .hod-content-grid { grid-template-columns:minmax(0,1fr); }
+  .hod-department-banner { align-items:flex-start; }
+  .hod-term-pill { margin-top:4px; }
+}
+@media (max-width:480px) {
+  .hod-department-banner { flex-wrap:wrap; gap:11px; padding:14px; }
+  .hod-department-mark { width:43px; height:43px; }
+  .hod-department-copy { flex:1; }
+  .hod-department-copy h2 { font-size:14px; }
+  .hod-term-pill { margin:0 0 0 54px; }
+  .hod-attendance-content { gap:8px; padding-right:0; padding-left:0; }
+  .hod-attendance-ring { width:98px; height:98px; }
+  .hod-attendance-ring > div { width:73px; height:73px; }
+  .hod-attendance-stats { min-width:104px; }
+  .hod-queue-item { gap:7px; }
+  .hod-queue-status { padding:4px; }
+}
