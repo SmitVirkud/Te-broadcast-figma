@@ -1,0 +1,172 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#078d2b">
+  <meta name="description" content="Vidyālankar Polytechnic HOD dashboard">
+  <title>HOD Dashboard | Vidyālankar Polytechnic</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="hod.css">
+</head>
+<body class="hod-dashboard">
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="HOD navigation">
+      <a class="brand" href="hod.html" aria-label="Vidyālankar Polytechnic home">
+        <span class="brand-mark">VP</span>
+        <span class="brand-name">vidyalankar Polytechnic</span>
+      </a>
+      <nav class="nav-list" aria-label="Dashboard sections">
+        <a class="nav-link active" href="#overview" data-section="overview"><span class="nav-icon">▦</span><span>Dashboard</span></a>
+        <a class="nav-link" href="#academics" data-section="academics"><span class="nav-icon">▥</span><span>Academic progress</span></a>
+        <a class="nav-link" href="#faculty" data-section="faculty"><span class="nav-icon">♙</span><span>Faculty</span></a>
+        <a class="nav-link" href="#attendance" data-section="attendance"><span class="nav-icon">◷</span><span>Attendance</span></a>
+        <a class="nav-link" href="#schedule" data-section="schedule"><span class="nav-icon">▧</span><span>Timetable</span></a>
+        <a class="nav-link" href="#approvals" data-section="approvals"><span class="nav-icon">▤</span><span>Review queue</span><span class="nav-badge">7</span></a>
+        <a class="nav-link" href="#notices" data-section="notices"><span class="nav-icon">▣</span><span>Notices</span></a>
+      </nav>
+      <div class="sidebar-bottom">
+        <a class="role-switch" href="index.html">↗ Switch to student view</a>
+        <div class="profile-mini"><div class="avatar">DH</div><div><strong>Department Head</strong><small>HOD portal</small></div></div>
+        <button class="nav-link logout" id="logoutButton" type="button"><span class="nav-icon">↪</span><span>Logout</span></button>
+      </div>
+    </aside>
+
+    <main class="main-area" id="overview">
+      <header class="topbar">
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false"><span></span><span></span><span></span></button>
+        <div class="breadcrumb"><span>Department Portal</span><span class="crumb-separator">/</span><strong id="currentPage">Dashboard</strong></div>
+        <div class="topbar-actions">
+          <label class="search-box"><span>⌕</span><input id="searchInput" type="search" placeholder="Search department updates..." aria-label="Search dashboard"><kbd>⌘ K</kbd></label>
+          <button class="icon-button notification-button" type="button" aria-label="Notifications">♧<i></i></button>
+          <button class="top-avatar" type="button" aria-label="Department Head profile">DH</button>
+        </div>
+      </header>
+
+      <section class="page-content">
+        <div class="welcome-row">
+          <div>
+            <p class="eyebrow" id="todayLabel"></p>
+            <h1>Good morning, Department Head <span aria-hidden="true">✦</span></h1>
+            <p class="muted">A snapshot of your department’s people, progress, and priorities.</p>
+          </div>
+          <button class="primary-button" id="departmentReport" type="button">▤ Department report</button>
+        </div>
+
+        <section class="hod-department-banner" aria-label="Department information">
+          <div class="hod-department-mark">EC</div>
+          <div class="hod-department-copy">
+            <p class="eyebrow">YOUR DEPARTMENT</p>
+            <h2>Electronics and Computer Engineering</h2>
+            <p>Semester 4 overview <span>·</span> Academic year 2026–27</p>
+          </div>
+          <span class="hod-term-pill"><i></i> Department active</span>
+        </section>
+
+        <div class="summary-grid hod-summary-grid" aria-label="Department summary">
+          <article class="summary-card">
+            <div class="card-heading"><span>Enrolled students</span><span class="metric-icon green-icon">♙</span></div>
+            <div class="metric-row"><strong>486</strong><span class="trend positive">↑ 4.2%</span></div>
+            <div class="hod-card-foot"><span>Across 12 class sections</span><a href="#academics" data-section="academics">View →</a></div>
+          </article>
+          <article class="summary-card">
+            <div class="card-heading"><span>Faculty members</span><span class="metric-icon peach-icon">♧</span></div>
+            <div class="metric-row"><strong>18</strong><span class="course-note">3 programs</span></div>
+            <div class="hod-card-foot"><span>Teaching staff this term</span><a href="#faculty" data-section="faculty">View →</a></div>
+          </article>
+          <article class="summary-card">
+            <div class="card-heading"><span>Average attendance</span><span class="metric-icon blue-icon">◷</span></div>
+            <div class="metric-row"><strong>88<span>%</span></strong><span class="trend positive">↑ 2.4%</span></div>
+            <div class="progress-track"><span style="width:88%"></span></div>
+            <small>Department-wide this semester</small>
+          </article>
+          <article class="summary-card">
+            <div class="card-heading"><span>Pending reviews</span><span class="metric-icon purple-icon">▤</span></div>
+            <div class="metric-row"><strong>07</strong><span class="hod-review-note">Need attention</span></div>
+            <div class="hod-card-foot"><span>Results and requests</span><a href="#approvals" data-section="approvals">Review →</a></div>
+          </article>
+        </div>
+
+        <div class="content-grid hod-content-grid">
+          <section class="panel" id="academics">
+            <div class="panel-header"><div><p class="eyebrow">SEMESTER 4 · DEPARTMENT SNAPSHOT</p><h2>Academic progress</h2></div><span class="hod-panel-pill">2026–27</span></div>
+            <div class="hod-performance-list">
+              <article class="hod-subject">
+                <div class="hod-subject-heading"><span class="course-art art-peach">OS</span><div class="hod-subject-name"><h3>Operating System using Linux</h3><p>3 classes · 124 students</p></div><div class="hod-subject-score"><strong>82%</strong><small>Avg. score</small></div></div>
+                <div class="hod-progress-row"><span>Course completion</span><strong>78%</strong></div><div class="hod-progress-track"><span style="width:78%"></span></div>
+              </article>
+              <article class="hod-subject">
+                <div class="hod-subject-heading"><span class="course-art art-green">ES</span><div class="hod-subject-name"><h3>Embedded System</h3><p>2 classes · 118 students</p></div><div class="hod-subject-score"><strong>76%</strong><small>Avg. score</small></div></div>
+                <div class="hod-progress-row"><span>Course completion</span><strong>68%</strong></div><div class="hod-progress-track"><span style="width:68%"></span></div>
+              </article>
+              <article class="hod-subject">
+                <div class="hod-subject-heading"><span class="course-art art-blue">IoT</span><div class="hod-subject-name"><h3>Internet of Things</h3><p>3 classes · 132 students</p></div><div class="hod-subject-score"><strong>86%</strong><small>Avg. score</small></div></div>
+                <div class="hod-progress-row"><span>Course completion</span><strong>84%</strong></div><div class="hod-progress-track"><span style="width:84%"></span></div>
+              </article>
+            </div>
+            <p class="hod-data-note">Academic figures are illustrative sample data.</p>
+          </section>
+
+          <section class="panel" id="faculty">
+            <div class="panel-header"><div><p class="eyebrow">TEACHING TEAM</p><h2>Faculty workload</h2></div><span class="hod-panel-pill">18 members</span></div>
+            <div class="hod-faculty-list">
+              <article class="hod-faculty"><span class="hod-faculty-avatar avatar-peach">PS</span><div class="hod-faculty-info"><h3>Prof. Priya Shah</h3><p>Operating System using Linux</p><div class="hod-workload-track"><span style="width:72%"></span></div></div><div class="hod-workload-value"><strong>4</strong><small>classes</small></div></article>
+              <article class="hod-faculty"><span class="hod-faculty-avatar avatar-green">RS</span><div class="hod-faculty-info"><h3>Prof. Rohan Shetty</h3><p>Embedded System</p><div class="hod-workload-track"><span style="width:58%"></span></div></div><div class="hod-workload-value"><strong>3</strong><small>classes</small></div></article>
+              <article class="hod-faculty"><span class="hod-faculty-avatar avatar-blue">AM</span><div class="hod-faculty-info"><h3>Prof. Anjum Mujawar</h3><p>Internet of Things</p><div class="hod-workload-track"><span style="width:76%"></span></div></div><div class="hod-workload-value"><strong>4</strong><small>classes</small></div></article>
+            </div>
+            <p class="hod-data-note">Workload figures are illustrative sample data.</p>
+          </section>
+
+          <section class="panel" id="attendance">
+            <div class="panel-header"><div><p class="eyebrow">THIS SEMESTER</p><h2>Attendance overview</h2></div><span class="hod-attendance-score">88%</span></div>
+            <div class="hod-attendance-content">
+              <div class="hod-attendance-ring" role="img" aria-label="Department attendance is 88 percent"><div><strong>88%</strong><small>Present</small></div></div>
+              <div class="hod-attendance-stats">
+                <div><span><i class="hod-dot legend-present"></i>Present</span><strong>6,842</strong></div>
+                <div><span><i class="hod-dot legend-absent"></i>Absent</span><strong>934</strong></div>
+                <div><span><i class="hod-dot legend-held"></i>Classes held</span><strong>7,776</strong></div>
+              </div>
+            </div>
+            <div class="hod-attendance-message"><span>✓</span><p><strong>Above department threshold</strong><br>Attendance is 13 points above the 75% minimum.</p></div>
+          </section>
+
+          <section class="panel" id="schedule">
+            <div class="panel-header"><div><p class="eyebrow" id="scheduleDay">TODAY</p><h2>Department timetable</h2></div><span class="hod-panel-pill">3 classes</span></div>
+            <div class="schedule-list">
+              <article class="schedule-item"><time>09:00<small>AM</small></time><span class="timeline-dot dot-green"></span><div class="schedule-info"><h3>Operating System using Linux</h3><p>Lecture · Room B-204</p><span class="schedule-tag">Completed</span></div></article>
+              <article class="schedule-item"><time>11:30<small>AM</small></time><span class="timeline-dot dot-peach"></span><div class="schedule-info"><h3>Embedded System</h3><p>Practical · Embedded Lab</p><span class="schedule-tag upcoming-tag">Up next</span></div></article>
+              <article class="schedule-item"><time>02:00<small>PM</small></time><span class="timeline-dot dot-blue"></span><div class="schedule-info"><h3>Internet of Things</h3><p>Lecture · IoT Lab</p></div></article>
+            </div>
+            <p class="hod-data-note">Sample timetable for demonstration.</p>
+          </section>
+
+          <section class="panel" id="approvals">
+            <div class="panel-header"><div><p class="eyebrow">ACTION REQUIRED</p><h2>Review queue</h2></div><span class="hod-queue-count">7 pending</span></div>
+            <div class="hod-queue-list">
+              <article class="hod-queue-item"><span class="hod-queue-icon queue-peach">▤</span><div><h3>Semester results approval</h3><p>Operating System using Linux · 2 sections</p></div><span class="hod-queue-status">Pending</span></article>
+              <article class="hod-queue-item"><span class="hod-queue-icon queue-blue">◷</span><div><h3>Attendance correction requests</h3><p>Embedded System · 3 requests</p></div><span class="hod-queue-status">Pending</span></article>
+              <article class="hod-queue-item"><span class="hod-queue-icon queue-green">♙</span><div><h3>Faculty leave request</h3><p>Prof. Rohan Shetty · 1 day</p></div><span class="hod-queue-status">Pending</span></article>
+            </div>
+            <p class="hod-data-note">Sample requests only; this page does not submit approvals.</p>
+          </section>
+
+          <section class="panel" id="notices">
+            <div class="panel-header"><div><p class="eyebrow">COLLEGE UPDATES</p><h2>Department notices</h2></div><span class="hod-panel-pill">2 new</span></div>
+            <div class="hod-notice-list">
+              <article class="hod-notice"><span class="notice-marker marker-coral"></span><div><div class="notice-meta"><span class="notice-category">ACADEMIC</span><time>Today</time></div><h3>Internal assessment marks submission</h3><p>Faculty are requested to submit Semester 4 internal marks for review before the department deadline.</p></div></article>
+              <article class="hod-notice"><span class="notice-marker marker-green"></span><div><div class="notice-meta"><span class="notice-category green-category">MEETING</span><time>Yesterday</time></div><h3>Department meeting · Friday, 11:00 AM</h3><p>Review the lab schedule and upcoming academic calendar in the faculty meeting room.</p></div></article>
+            </div>
+          </section>
+        </div>
+        <footer class="page-footer"><span>© 2026 Vidyālankar Polytechnic</span><span>Sample dashboard data · <a href="mailto:support@vidyalankar.edu">Contact department support</a></span></footer>
+      </section>
+    </main>
+  </div>
+  <div class="sidebar-scrim" id="sidebarScrim"></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="hod.js"></script>
+</body>
+</html>
