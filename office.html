@@ -1,0 +1,119 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="theme-color" content="#078d2b">
+  <meta name="description" content="Vidyālankar Polytechnic office staff dashboard">
+  <title>Office Dashboard | Vidyālankar Polytechnic</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Playfair+Display:wght@600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+  <link rel="stylesheet" href="office.css">
+</head>
+<body class="office-dashboard">
+  <div class="app-shell">
+    <aside class="sidebar" id="sidebar" aria-label="Office navigation">
+      <a class="brand" href="office.html" aria-label="Vidyālankar Polytechnic home"><span class="brand-mark">VP</span><span class="brand-name">vidyalankar Polytechnic</span></a>
+      <nav class="nav-list" aria-label="Dashboard sections">
+        <a class="nav-link active" href="#overview" data-section="overview"><span class="nav-icon" aria-hidden="true">▦</span><span>Dashboard</span></a>
+        <a class="nav-link" href="#requests" data-section="requests"><span class="nav-icon" aria-hidden="true">▤</span><span>Service requests</span><span class="nav-badge">8</span></a>
+        <a class="nav-link" href="#admissions" data-section="admissions"><span class="nav-icon" aria-hidden="true">♙</span><span>Admissions</span></a>
+        <a class="nav-link" href="#finance" data-section="finance"><span class="nav-icon" aria-hidden="true">▣</span><span>Fee records</span></a>
+        <a class="nav-link" href="#schedule" data-section="schedule"><span class="nav-icon" aria-hidden="true">▧</span><span>Appointments</span></a>
+        <a class="nav-link" href="#notices" data-section="notices"><span class="nav-icon" aria-hidden="true">◷</span><span>Notices</span></a>
+      </nav>
+      <div class="sidebar-bottom">
+        <a class="role-switch" href="index.html"><span aria-hidden="true">↗</span> Switch to student view</a>
+        <div class="profile-mini"><div class="avatar">OS</div><div><strong>Office Staff</strong><small>Administration portal</small></div></div>
+        <button class="nav-link logout" id="logoutButton" type="button"><span class="nav-icon" aria-hidden="true">↪</span><span>Logout</span></button>
+      </div>
+    </aside>
+
+    <main class="main-area" id="overview">
+      <header class="topbar">
+        <button class="menu-toggle" id="menuToggle" type="button" aria-label="Open navigation" aria-expanded="false" aria-controls="sidebar"><span></span><span></span><span></span></button>
+        <div class="breadcrumb"><span>Administration</span><span class="crumb-separator">/</span><strong id="currentPage">Dashboard</strong></div>
+        <div class="topbar-actions">
+          <label class="search-box"><span aria-hidden="true">⌕</span><input id="searchInput" type="search" placeholder="Search requests, students..." aria-label="Search dashboard"><kbd>Ctrl K</kbd></label>
+          <button class="icon-button notification-button" type="button" aria-label="Notifications"><span aria-hidden="true">♧</span><i></i></button>
+          <button class="top-avatar" type="button" aria-label="Office staff profile">OS</button>
+        </div>
+      </header>
+
+      <section class="page-content">
+        <div class="welcome-row">
+          <div><p class="eyebrow" id="todayLabel"></p><h1>Good morning, Office Team <span aria-hidden="true">✦</span></h1><p class="muted">Your daily overview of student services and campus administration.</p></div>
+          <button class="primary-button" id="newRequestButton" type="button"><span aria-hidden="true">＋</span> New service request</button>
+        </div>
+
+        <section class="office-banner" aria-label="Office overview">
+          <div class="office-mark" aria-hidden="true">VP</div>
+          <div><p class="eyebrow">ADMINISTRATION OFFICE</p><h2>Student Services &amp; Records</h2><p>Vidyālankar Polytechnic <span>·</span> Main campus</p></div>
+          <span class="office-open"><i></i> Office open</span>
+        </section>
+
+        <div class="summary-grid office-summary" aria-label="Office summary">
+          <article class="summary-card"><div class="card-heading"><span>Open service requests</span><span class="metric-icon peach-icon" aria-hidden="true">▤</span></div><div class="metric-row"><strong>24</strong><span class="office-metric-note">8 due today</span></div><small>Student and faculty enquiries</small></article>
+          <article class="summary-card"><div class="card-heading"><span>Applications to verify</span><span class="metric-icon blue-icon" aria-hidden="true">♙</span></div><div class="metric-row"><strong>18</strong><span class="trend positive">6 received today</span></div><small>Admissions and student records</small></article>
+          <article class="summary-card"><div class="card-heading"><span>Fee receipts today</span><span class="metric-icon green-icon" aria-hidden="true">▣</span></div><div class="metric-row"><strong class="office-currency">₹48,500</strong><span class="office-metric-note">31 receipts</span></div><small>Payments recorded today</small></article>
+          <article class="summary-card"><div class="card-heading"><span>Visitors expected</span><span class="metric-icon purple-icon" aria-hidden="true">◷</span></div><div class="metric-row"><strong>12</strong><span class="office-metric-note">Next at 10:30 AM</span></div><small>Appointments scheduled today</small></article>
+        </div>
+
+        <div class="content-grid office-grid">
+          <section class="panel office-requests-panel" id="requests">
+            <div class="panel-header"><div><p class="eyebrow">FOLLOW UP TODAY</p><h2>Recent service requests</h2></div><span class="office-count">8 due today</span></div>
+            <div class="office-table-wrap"><table class="office-table"><thead><tr><th>Request</th><th>Submitted</th><th>Priority</th><th>Status</th><th></th></tr></thead><tbody>
+              <tr class="office-request"><td><strong>Bonafide certificate</strong><small>Jay Student · VP-240184</small></td><td>Today</td><td><span class="priority normal-priority">Normal</span></td><td><span class="request-status status-progress">In progress</span></td><td><button class="office-row-action" type="button" data-action="request">Open</button></td></tr>
+              <tr class="office-request"><td><strong>Transcript request</strong><small>Riya Kulkarni · VP-230097</small></td><td>Today</td><td><span class="priority high-priority">High</span></td><td><span class="request-status status-new">New</span></td><td><button class="office-row-action" type="button" data-action="request">Open</button></td></tr>
+              <tr class="office-request"><td><strong>Fee receipt copy</strong><small>Arjun Patil · VP-240231</small></td><td>Yesterday</td><td><span class="priority normal-priority">Normal</span></td><td><span class="request-status status-progress">In progress</span></td><td><button class="office-row-action" type="button" data-action="request">Open</button></td></tr>
+              <tr class="office-request"><td><strong>Personal details correction</strong><small>Sana Shaikh · VP-220166</small></td><td>Yesterday</td><td><span class="priority low-priority">Low</span></td><td><span class="request-status status-new">New</span></td><td><button class="office-row-action" type="button" data-action="request">Open</button></td></tr>
+            </tbody></table></div>
+            <p class="office-sample-note">Example records only; no student data system is connected.</p>
+          </section>
+
+          <section class="panel office-tasks-panel" id="admissions">
+            <div class="panel-header"><div><p class="eyebrow">YOUR CHECKLIST</p><h2>Today’s priorities</h2></div><span class="office-count">4 tasks</span></div>
+            <div class="office-task-list">
+              <article class="office-task"><span class="task-check task-done" aria-hidden="true">✓</span><div><h3>Prepare student ID cards</h3><p>Admissions · 12 new students</p></div><span class="task-due done-label">Done</span></article>
+              <article class="office-task"><span class="task-check" aria-hidden="true"></span><div><h3>Verify admission documents</h3><p>First-year intake · 8 files</p></div><span class="task-due due-now">Due today</span></article>
+              <article class="office-task"><span class="task-check" aria-hidden="true"></span><div><h3>Send semester fee reminders</h3><p>Semester 4 · 16 students</p></div><span class="task-due due-now">Due today</span></article>
+              <article class="office-task"><span class="task-check" aria-hidden="true"></span><div><h3>Archive completed requests</h3><p>Student records · 5 files</p></div><span class="task-due">This week</span></article>
+            </div>
+          </section>
+
+          <section class="panel office-finance-panel" id="finance">
+            <div class="panel-header"><div><p class="eyebrow">PAYMENTS OVERVIEW</p><h2>Fee records</h2></div><span class="office-count">Current term</span></div>
+            <div class="fee-summary"><div><span>Collected this month</span><strong>₹8,42,600</strong></div><span class="fee-trend">↑ 8.3%</span></div>
+            <div class="fee-progress"><span style="width:72%"></span></div>
+            <div class="fee-progress-label"><span>Monthly collection target</span><strong>72%</strong></div>
+            <div class="fee-meta"><span>Target <b>₹11,70,000</b></span><span>Receipts today <b>31</b></span></div>
+            <p class="office-sample-note">Illustrative figures; verify against the official finance system.</p>
+          </section>
+
+          <section class="panel office-appointments-panel" id="schedule">
+            <div class="panel-header"><div><p class="eyebrow" id="scheduleDay">TODAY</p><h2>Upcoming appointments</h2></div><span class="office-count">12 today</span></div>
+            <div class="office-appointment-list">
+              <article class="office-appointment"><time>10:30<small>AM</small></time><span class="appointment-dot dot-peach"></span><div><h3>Jay Student</h3><p>Bonafide certificate collection</p></div><span class="appointment-type">Student</span></article>
+              <article class="office-appointment"><time>11:15<small>AM</small></time><span class="appointment-dot dot-green"></span><div><h3>Mrs. Desai</h3><p>Admission enquiry · First year</p></div><span class="appointment-type">Parent</span></article>
+              <article class="office-appointment"><time>12:00<small>PM</small></time><span class="appointment-dot dot-blue"></span><div><h3>Prof. Priya Shah</h3><p>Submit internal assessment records</p></div><span class="appointment-type">Faculty</span></article>
+            </div>
+            <p class="office-sample-note">Sample appointments for demonstration.</p>
+          </section>
+
+          <section class="panel office-notices-panel" id="notices">
+            <div class="panel-header"><div><p class="eyebrow">OFFICE UPDATES</p><h2>Notices &amp; reminders</h2></div><span class="office-count">2 new</span></div>
+            <article class="office-notice"><span class="notice-marker marker-coral"></span><div><div class="notice-meta"><span class="notice-category">DEADLINE</span><time>Today</time></div><h3>Admission document verification</h3><p>Complete pending document checks for the incoming cohort before the admissions review.</p></div></article>
+            <article class="office-notice"><span class="notice-marker marker-green"></span><div><div class="notice-meta"><span class="notice-category green-category">FINANCE</span><time>Yesterday</time></div><h3>Semester fee reconciliation</h3><p>Submit the weekly payment reconciliation report to the finance office by Friday.</p></div></article>
+          </section>
+        </div>
+        <footer class="page-footer"><span>© 2026 Vidyālankar Polytechnic</span><span>Sample dashboard data · <a href="mailto:support@vidyalankar.edu">Contact administration support</a></span></footer>
+      </section>
+    </main>
+  </div>
+  <div class="sidebar-scrim" id="sidebarScrim"></div>
+  <div class="toast" id="toast" role="status" aria-live="polite"></div>
+  <script src="office.js"></script>
+</body>
+</html>
